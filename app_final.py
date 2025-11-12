@@ -126,7 +126,7 @@ def forgot_password_simulation(email_or_username, is_admin=False):
     st.sidebar.warning("Sistemimiz simülasyon modunda olduğundan, şifre sıfırlama linki kayıtlı e-posta adresinize gönderilmiştir.")
     time.sleep(1)
     if is_admin:
-        st.sidebar.success(f" Yönetici Şifresi sıfırlama maili 'admin@robot.com' adresine gönderildi.")
+        st.sidebar.success(f" Yönetici Şifresi sıfırlama maili 'shn96468@gmail.com' adresine gönderildi.")
     else:
         user_email = "kayıtlı_eposta_adresi"
         for user in MOCK_USERS:
@@ -583,4 +583,5 @@ with col_tech:
     st.markdown("Kullanılan Teknoloji: **Streamlit, Python, Session State**")
 
 with col_stats:
+
     st.progress(100, text="Uygulama Hazırlık Oranı: %100 (Tüm Modüller Tamamlanmıştır)")
